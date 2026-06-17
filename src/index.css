@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+/* 
+  Authentic B.Tech Student design styling 
+*/
+* {
+    font-size: medium;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2edf6; /* Soft aesthetic off-white */
+}
+
+/* Base custom styles to match the user's style.css draft */
+div h1:hover {
+    color: #9F4232;
+    transition: color 0.2s ease;
+}
+
+/* Page Navigation Bar */
+nav {
+    background-color: #333333;
+    padding: 15px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;   
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+    text-align: center;
+}
+
+/* Styling nav links to allow active tab display */
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 24px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.nav-link-active {
+    color: #fcd34d !important; /* Accent gold highlight */
+    border-bottom: 2px solid #ea3654;
+}
+
+.nav-link:hover {
+    color: #B05F6E;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Custom layout container exactly like the user's CSS draft but cleaner */
+.container {
+    display: block;
+    padding: 40px;
+    text-align: center;
+    border: #ea3654 dashed 5px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 520px;
+    margin: 24px auto;
+    max-width: 900px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.container h1 {
+    color: #CD7060;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.container p {
+    color: rgb(211, 68, 75);
+    font-size: 24px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* Custom form fields design as drafted in style.css */
+.form {
+    display: block;
+    margin: 20px auto;
+    background-color: #f9f9f9;
+    border: #333333 2px solid;
+    font-size: 20px;
+    padding: 24px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.form fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.form legend {
+    font-size: 24px;
+    font-weight: bold;
+    color: #CD7060;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #CD7060;
+    padding-bottom: 4px;
+    width: 100%;
+}
+
+.form label {
+    font-weight: bold;
+    color: #333333;
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.form input[type="submit"] {
+    background-color: #CD7060;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.form input[type="submit"]:hover {
+    background-color: #9F4232;
+}
+
+/* Static, full-width footer exactly matching the description */
+footer {
+    background-color: #e3afa6e0;
+    color: #333333;
+    text-align: center;
+    padding: 12px;
+    position: relative;
+    width: 100%;
+    margin-top: 40px;
+    border-top: 1px solid #ea365444;
+}
+
+footer p {
+    margin: 0;
+    color: #2c1611;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Dynamic avatar holder */
+.photo-container {
+    margin-top: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.photo-container img, 
+.photo-container .avatar-fallback {
+    width: 270px;
+    height: 280px;
+    border-radius: 25%;
+    border: 5px solid #340404c2;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+a,
+a:hover,
+a:visited,
+a:active {
+  text-decoration: none;
+}
+
+/* General improvements without clutter */
+.project-item {
+    background-color: #fcf8f7;
+    border: 2px dashed #CD7060;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: left;
+}
+
+.project-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(234, 54, 84, 0.1);
+}
+
+.project-item h3 {
+    font-size: 24px;
+    color: #9F4232;
+    margin: 0 0 10px 0;
+    font-weight: bold;
+}
+
+.project-item p {
+    font-size: 16px;
+    color: #444444;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.project-links {
+    display: flex;
+    gap: 15px;
+}
+
+.project-link {
+    color: #CD7060;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+.project-link:hover {
+    color: #ea3654;
+}
+
+.badge {
+    background-color: #333333;
+    color: #fde047;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-family: monospace;
+    display: inline-block;
+    margin-right: 6px;
+}
